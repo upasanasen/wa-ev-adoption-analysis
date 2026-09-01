@@ -1,0 +1,8 @@
+# Raw and cleaned data (~70 MB) -- regenerate with R/01_download_data.R
+data/
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
