@@ -1,4 +1,4 @@
-# Electric Vehicle Adoption in Washington State
+# TESLA — Transport Electrification, Share, Load & Adoption Analysis
 
 An exploratory analysis of Washington State's electric vehicle fleet, built in **R** with the tidyverse, using the [Electric Vehicle Population Data](https://catalog.data.gov/dataset/electric-vehicle-population-data) published by the WA Department of Licensing (DOL).
 
